@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-gluon"
+version = "0.1.0"
+category = "gui-platform"
+description = "SigmaOS Gluon — framework for building JS desktop apps"
