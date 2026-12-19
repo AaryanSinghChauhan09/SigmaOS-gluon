@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gluon-maintenance
-description: Maintain SigmaOS-gluon (system): SigmaOS Gluon — framework for building JS desktop apps
+description: "Maintain SigmaOS-gluon (system): SigmaOS Gluon — framework for building JS desktop apps"
 ---
 
 # SigmaOS-gluon Maintenance & Parity Skill
