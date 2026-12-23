@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-gluon"
 version = "0.1.0"
-category = "gui-platform"
+category = "Platform"
 description = "SigmaOS Gluon — framework for building JS desktop apps"
 language = "rust"
 license = "GPL-3.0-or-later"
