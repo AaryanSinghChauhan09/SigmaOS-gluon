@@ -1,6 +1,6 @@
 # SigmaOS-gluon
 
-- **Description:** SigmaOS Gluon — framework for building JS desktop apps
+- **Description:** Gluon — framework for building JS desktop apps
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** inline/unit tests detected

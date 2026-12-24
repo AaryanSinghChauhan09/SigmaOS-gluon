@@ -1,6 +1,6 @@
 # SigmaOS-gluon Component Wiki
 
-SigmaOS Gluon — framework for building JS desktop apps
+Gluon — framework for building JS desktop apps
 
 ## Overview
 

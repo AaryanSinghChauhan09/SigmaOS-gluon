@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-gluon` code, tests, manifests, or doc
 |-------|-------|
 | **Name** | `SigmaOS-gluon` |
 | **Kebab** | `gluon` |
-| **Description** | SigmaOS Gluon — framework for building JS desktop apps |
+| **Description** | Gluon — framework for building JS desktop apps |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | gui-platform |

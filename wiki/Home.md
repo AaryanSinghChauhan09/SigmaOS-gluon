@@ -1,10 +1,10 @@
 # SigmaOS-gluon
 
-SigmaOS Gluon — framework for building JS desktop apps
+Gluon — framework for building JS desktop apps
 
 ## Overview
 
-`SigmaOS-gluon` — SigmaOS Gluon — framework for building JS desktop apps. It follows the fleet-wide
+`SigmaOS-gluon` — Gluon — framework for building JS desktop apps. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

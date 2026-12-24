@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Gluon — framework for building JS desktop apps
+- **Description:** Gluon — framework for building JS desktop apps
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-gluon` · Version `0.1.0` · Kind `gui_toolkit` · Category `gui-platform`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
